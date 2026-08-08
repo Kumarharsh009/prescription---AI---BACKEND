@@ -1,0 +1,22 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+
+# Roboflow inference
+inference-sdk
+
+# OCR (optional - install on machines with enough resources)
+# easyocr
+# opencv-python
+# pytesseract
+
+# AI enhancement
+google-generativeai
+
+# Database (optional)
+pymongo
+
+# Image processing (needed even if easyocr is excluded)
+numpy

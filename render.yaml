@@ -1,0 +1,17 @@
+# ============================================================
+# Render Blueprint for AI Prescription Intelligence - Backend
+# ============================================================
+# Requires: GEMINI_API_KEY and ROBOFLOW_API_KEY set in the
+# Render dashboard "Environment" section (never in this file).
+services:
+  - type: web
+    name: prescription-doctor-backend
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    autoDeploy: true
+    healthCheckPath: /
+    envVars:
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
